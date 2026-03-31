@@ -57,7 +57,7 @@ enum send_ctl_flags {
     SC_BW_SAMPLER_INIT = 1 << 23, /* bw_sampler is initialized */
     SC_KEEP_BW_SAMPLER = 1 << 24, /* keep bw sampler for conn lifetime */
 #if LSQUIC_DEVEL
-    SC_DYN_PTHRESH  =  1 << 31u,    /* dynamic packet threshold enabled */
+    SC_DYN_PTHRESH  =  1u << 31,    /* dynamic packet threshold enabled */
 #endif
 };
 

@@ -505,7 +505,7 @@ lsquic_ev_log_generated_http_headers (const lsquic_cid_t *cid,
         memcpy(&dep_stream_id, prio_frame->hpf_stream_id, 4);
         dep_stream_id = htonl(dep_stream_id);
         exclusive = dep_stream_id >> 31;
-        dep_stream_id &= ~(1 << 31);
+        dep_stream_id &= ~(1u << 31);
         weight = prio_frame->hpf_weight + 1;
         LCID("generated HTTP request HEADERS for stream %"PRIu64
             ", dep stream: %"PRIu64", weight: %hu, exclusive: %d", stream_id,

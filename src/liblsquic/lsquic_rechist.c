@@ -93,7 +93,7 @@ rechist_dump(struct lsquic_rechist *rechist)
         {
             ++n_elems;
             struct rechist_elem *el =  &rechist->rh_elems[idx];
-            fprintf(stderr, " (%u)", idx); 
+            fprintf(stderr, " (%d)", idx);
             rechist_dump_elem(el);            
             if (el->re_next == UINT_MAX)
                 break;
